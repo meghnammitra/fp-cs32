@@ -1,0 +1,33 @@
+category,subtopic,age_group,summary,source_name,source_url
+HIPAA Privacy,Medical records access,Adult,Adults generally have the right to inspect review and obtain copies of their medical records,HHS HIPAA Right of Access,https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html
+HIPAA Privacy,Medical records access,Older Adult,Older adults generally have the same right to access their medical records as other adults,HHS HIPAA Right of Access,https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html
+HIPAA Privacy,Minor privacy,Minor,Minor privacy rights depend on consent and may involve parental access,HHS Minors and Personal Representatives,https://www.hhs.gov/hipaa/for-professionals/faq/personal-representatives-and-minors/index.html
+HIPAA Privacy,Correction requests,Adult,Adults can request corrections to their medical records,HHS HIPAA,https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html
+HIPAA Privacy,Privacy of information,All,Health information must generally be kept private under HIPAA,HHS HIPAA Privacy Rule,https://www.hhs.gov/hipaa/for-professionals/privacy/index.html
+HIPAA Privacy,Notice of privacy practices,All,Patients generally have the right to receive a notice explaining how their information is used,HHS HIPAA,https://www.hhs.gov/hipaa/for-professionals/privacy/index.html
+HIPAA Privacy,File complaint,All,Patients can file a complaint if they believe their privacy rights were violated,HHS OCR,https://www.hhs.gov/hipaa/filing-a-complaint/index.html
+HIPAA Privacy,Sharing with family,Adult,Providers may share information with family involved in care in certain situations,HHS HIPAA,https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html
+HIPAA Privacy,Personal representatives,Adult,Authorized representatives may act on behalf of a patient for HIPAA rights,HHS HIPAA,https://www.hhs.gov/hipaa/for-professionals/faq/personal-representatives-and-minors/index.html
+HIPAA Privacy,Minor consent rules,Minor,HIPAA defers to state law on whether minors can consent to care,HHS HIPAA,https://www.hhs.gov/hipaa/for-professionals/faq/personal-representatives-and-minors/index.html
+
+HIPAA Privacy,Request copies of records,Adult,Patients can request copies of their records in a requested format if possible,HHS HIPAA,https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html
+HIPAA Privacy,Request copies of records,Older Adult,Older adults can request copies of their records,HHS HIPAA,https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html
+HIPAA Privacy,Exceptions to access,Adult,Some records such as psychotherapy notes may not be accessible,HHS HIPAA,https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html
+HIPAA Privacy,Timely access to records,Adult,Providers must generally respond to access requests within a set time frame,HHS HIPAA,https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html
+HIPAA Privacy,Fees for records,Adult,Providers may charge reasonable cost based fees for copies of records,HHS HIPAA,https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html
+
+Nondiscrimination,Age discrimination protections,Older Adult,Healthcare programs may not discriminate based on age,HHS Section 1557,https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html
+Nondiscrimination,Disability discrimination protections,All,Healthcare programs may not discriminate based on disability,HHS Section 1557,https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html
+Nondiscrimination,Sex discrimination protections,All,Healthcare programs may not discriminate based on sex,HHS Section 1557,https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html
+Nondiscrimination,Race and national origin protections,All,Healthcare programs may not discriminate based on race or national origin,HHS Section 1557,https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html
+Nondiscrimination,Language access,All,Programs may need to provide language assistance for limited English proficiency,HHS OCR,https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html
+Nondiscrimination,Effective communication,All,Programs must provide effective communication for people with disabilities,HHS OCR,https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html
+
+Hospitalization Rights,Informed decisions,Adult,Patients have the right to make informed decisions about their care,CMS Patient Rights,https://www.ecfr.gov/current/title-42/section-482.13
+Hospitalization Rights,Participation in care,All,Patients have the right to participate in care planning,CMS Patient Rights,https://www.ecfr.gov/current/title-42/section-482.13
+Hospitalization Rights,Refuse treatment,Adult,Patients may refuse treatment in most cases,CMS Patient Rights,https://www.ecfr.gov/current/title-42/section-482.13
+Hospitalization Rights,Visitation rights,All,Patients have rights regarding visitors,CMS Patient Rights,https://www.ecfr.gov/current/title-42/section-482.13
+Hospitalization Rights,Freedom from abuse,All,Patients have the right to be free from abuse and harassment,CMS Patient Rights,https://www.ecfr.gov/current/title-42/section-482.13
+Hospitalization Rights,Privacy and confidentiality,All,Patients have rights to privacy in hospital settings,CMS Patient Rights,https://www.ecfr.gov/current/title-42/section-482.13
+Hospitalization Rights,Advance directives,Adult,Patients have rights related to advance directives,CMS Patient Rights,https://www.cms.gov/Regulations-and-Guidance/Legislation/CFCsAndCoPs
+Hospitalization Rights,Guardian decision making,Minor,Guardians generally make medical decisions for minors,CMS Patient Rights,https://www.ecfr.gov/current/title-42/section-482.13
